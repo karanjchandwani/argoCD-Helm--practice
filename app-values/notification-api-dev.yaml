@@ -1,0 +1,7 @@
+fullnameOverride: "notification-api"
+replicaCount: 1
+image:
+  repository: kennethreitz/httpbin
+  tag: "latest"
+service:
+  port: 8000
