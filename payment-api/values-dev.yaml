@@ -1,0 +1,8 @@
+replicaCount: 2 # Let's give payment an extra replica for high availability!
+image:
+  repository: kennethreitz/httpbin
+  pullPolicy: IfNotPresent
+  tag: "latest"
+service:
+  type: ClusterIP
+  port: 8000
